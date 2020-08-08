@@ -27,6 +27,7 @@ You are a young lion named Vern. You wake up in a strange place and have to find
 * end: Exit game and will ask to save or not.
 
 ## Walkthrough
+* WIP [Walkthrough Page](https://github.com/layonthehorn/text_adventure_game/wiki/Walkthrough-To-Game)
 
 
 
